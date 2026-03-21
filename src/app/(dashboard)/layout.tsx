@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useAuth } from "@/context/AuthContext";
-import { IconBag, IconHome, IconCube, IconTruck, IconCart, IconChart, IconUsers } from "@/components/icons";
+import { IconBag, IconHome, IconCube, IconTruck, IconCart, IconChart } from "@/components/icons";
 
 const nav = [
   { href: "/dashboard", label: "Dashboard", icon: IconHome },
@@ -12,7 +12,6 @@ const nav = [
   { href: "/proveedores", label: "Proveedores", icon: IconTruck },
   { href: "/ventas", label: "Ventas", icon: IconCart },
   { href: "/reportes", label: "Reportes", icon: IconChart },
-  { href: "/usuarios", label: "Usuarios", icon: IconUsers, adminOnly: true },
 ];
 
 export default function DashboardLayout({

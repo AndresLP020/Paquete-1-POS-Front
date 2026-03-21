@@ -170,12 +170,6 @@ export default function ReportesPage() {
               <IconDownload className="h-4 w-4" />
               Exportar reporte
             </button>
-            <a
-              href="/reportes"
-              className="rounded-lg border border-slate-600 bg-slate-800 px-4 py-2 text-sm text-slate-300 hover:bg-slate-700"
-            >
-              Ver historial
-            </a>
           </div>
         </div>
         <p className="text-slate-400 text-sm">
